@@ -175,7 +175,7 @@ Day-001-Longest-Common-Prefix/
 | 56 | [2](https://leetcode.com/problems/add-two-numbers/) | [Add Two Numbers](./Day-056-Add-Two-Numbers) | 🟡 Medium | Linked List Traversal + Carry Simulation | ✅ |
 | 57 | [143](https://leetcode.com/problems/reorder-list/) | [Reorder List](./Day-057-Reorder-List) | 🟡 Medium | Fast & Slow Pointers | ✅ |
 | 58 | [146](https://leetcode.com/problems/lru-cache/) | [LRU Cache](./Day-058-LRU-Cache) | 🟡 Medium | Hash Map + Doubly Linked List | ✅ |
-| 59 | [23](https://leetcode.com/problems/merge-k-sorted-lists/) | [Merge k Sorted Lists](./Day-059-Merge-k-Sorted-Lists/) | 🔴 Hard | Pairwise Merge | ✅ |
+| 59 | [23](https://leetcode.com/problems/merge-k-sorted-lists/) | [Merge k Sorted Lists](./Day-059-Merge-k-Sorted-Lists) | 🔴 Hard | Pairwise Merge | ✅ |
 
 
 ### Phase 7 - Trees
