@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 59 of 140 complete** | **59 / 140 solved**
+**Day 60 of 140 complete** | **60 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
-| 🟢 Easy    | 26     | 51      |
+| 🟢 Easy    | 27     | 51      |
 | 🟡 Medium  | 31      | 83      |
 | 🔴 Hard    | 2      | 6       |
-| **All**    | **59**  | **140** |
+| **All**    | **60**  | **140** |
 
 ---
 
@@ -184,7 +184,7 @@ Day-001-Longest-Common-Prefix/
 
 | Day | # | Problem | Difficulty | Technique | Solved |
 | --- | --- | ------- | ---------- | --------- | ------ |
-| 60 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](./Day-060-Maximum-Depth-of-Binary-Tree) | 🟢 Easy |  | ⬜ |
+| 60 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](./Day-060-Maximum-Depth-of-Binary-Tree) | 🟢 Easy | Recursive DFS | ✅ |
 | 61 | [226](https://leetcode.com/problems/invert-binary-tree/) | [Invert Binary Tree](./Day-061-Invert-Binary-Tree) | 🟢 Easy |  | ⬜ |
 | 62 | [100](https://leetcode.com/problems/same-tree/) | [Same Tree](./Day-062-Same-Tree) | 🟢 Easy |  | ⬜ |
 | 63 | [112](https://leetcode.com/problems/path-sum/) | [Path Sum](./Day-063-Path-Sum) | 🟢 Easy |  | ⬜ |
