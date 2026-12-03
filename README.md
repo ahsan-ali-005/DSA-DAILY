@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 61 of 140 complete** | **61 / 140 solved**
+**Day 62 of 140 complete** | **62 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
-| 🟢 Easy    | 28     | 51      |
+| 🟢 Easy    | 29     | 51      |
 | 🟡 Medium  | 31      | 83      |
 | 🔴 Hard    | 2      | 6       |
-| **All**    | **61**  | **140** |
+| **All**    | **62**  | **140** |
 
 ---
 
@@ -185,8 +185,8 @@ Day-001-Longest-Common-Prefix/
 | Day | # | Problem | Difficulty | Technique | Solved |
 | --- | --- | ------- | ---------- | --------- | ------ |
 | 60 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](./Day-060-Maximum-Depth-of-Binary-Tree) | 🟢 Easy | Recursive DFS | ✅ |
-| 61 | [226](https://leetcode.com/problems/invert-binary-tree/) | [Invert Binary Tree](./Day-061-Invert-Binary-Tree) | 🟢 Easy |  | ✅ |
-| 62 | [100](https://leetcode.com/problems/same-tree/) | [Same Tree](./Day-062-Same-Tree) | 🟢 Easy |  | ⬜ |
+| 61 | [226](https://leetcode.com/problems/invert-binary-tree/) | [Invert Binary Tree](./Day-061-Invert-Binary-Tree) | 🟢 Easy | Tree DFS | ✅ |
+| 62 | [100](https://leetcode.com/problems/same-tree/) | [Same Tree](./Day-062-Same-Tree) | 🟢 Easy | Tree DFS | ✅ |
 | 63 | [112](https://leetcode.com/problems/path-sum/) | [Path Sum](./Day-063-Path-Sum) | 🟢 Easy |  | ⬜ |
 | 64 | [108](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | [Convert Sorted Array to Binary Search Tree](./Day-064-Convert-Sorted-Array-to-Binary-Search-Tree) | 🟢 Easy |  | ⬜ |
 | 65 | [572](https://leetcode.com/problems/subtree-of-another-tree/) | [Subtree of Another Tree](./Day-065-Subtree-of-Another-Tree) | 🟢 Easy |  | ⬜ |
