@@ -187,7 +187,7 @@ Day-001-Longest-Common-Prefix/
 | 60 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](./Day-060-Maximum-Depth-of-Binary-Tree) | 🟢 Easy | Recursive DFS | ✅ |
 | 61 | [226](https://leetcode.com/problems/invert-binary-tree/) | [Invert Binary Tree](./Day-061-Invert-Binary-Tree) | 🟢 Easy | Tree DFS | ✅ |
 | 62 | [100](https://leetcode.com/problems/same-tree/) | [Same Tree](./Day-062-Same-Tree) | 🟢 Easy | Tree DFS | ✅ |
-| 63 | [112](https://leetcode.com/problems/path-sum/) | [Path Sum](./Day-063-Path-Sum) | 🟢 Easy |  | ⬜ |
+| 63 | [112](https://leetcode.com/problems/path-sum/) | [Path Sum](./Day-063-Path-Sum) | 🟢 Easy |  | ✅ |
 | 64 | [108](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | [Convert Sorted Array to Binary Search Tree](./Day-064-Convert-Sorted-Array-to-Binary-Search-Tree) | 🟢 Easy |  | ⬜ |
 | 65 | [572](https://leetcode.com/problems/subtree-of-another-tree/) | [Subtree of Another Tree](./Day-065-Subtree-of-Another-Tree) | 🟢 Easy |  | ⬜ |
 | 66 | [110](https://leetcode.com/problems/balanced-binary-tree/) | [Balanced Binary Tree](./Day-066-Balanced-Binary-Tree) | 🟢 Easy |  | ⬜ |
