@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 63 of 140 complete** | **63 / 140 solved**
+**Day 64 of 140 complete** | **64 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
-| 🟢 Easy    | 30     | 51      |
+| 🟢 Easy    | 31     | 51      |
 | 🟡 Medium  | 31      | 83      |
 | 🔴 Hard    | 2      | 6       |
-| **All**    | **63**  | **140** |
+| **All**    | **64**  | **140** |
 
 ---
 
@@ -188,7 +188,7 @@ Day-001-Longest-Common-Prefix/
 | 61 | [226](https://leetcode.com/problems/invert-binary-tree/) | [Invert Binary Tree](./Day-061-Invert-Binary-Tree) | 🟢 Easy | Tree DFS | ✅ |
 | 62 | [100](https://leetcode.com/problems/same-tree/) | [Same Tree](./Day-062-Same-Tree) | 🟢 Easy | Tree DFS | ✅ |
 | 63 | [112](https://leetcode.com/problems/path-sum/) | [Path Sum](./Day-063-Path-Sum) | 🟢 Easy | Tree DFS | ✅ |
-| 64 | [108](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | [Convert Sorted Array to Binary Search Tree](./Day-064-Convert-Sorted-Array-to-Binary-Search-Tree) | 🟢 Easy |  | ⬜ |
+| 64 | [108](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | [Convert Sorted Array to Binary Search Tree](./Day-064-Convert-Sorted-Array-to-Binary-Search-Tree) | 🟢 Easy | Divide and Conquer + Tree DFS | ✅ |
 | 65 | [572](https://leetcode.com/problems/subtree-of-another-tree/) | [Subtree of Another Tree](./Day-065-Subtree-of-Another-Tree) | 🟢 Easy |  | ⬜ |
 | 66 | [110](https://leetcode.com/problems/balanced-binary-tree/) | [Balanced Binary Tree](./Day-066-Balanced-Binary-Tree) | 🟢 Easy |  | ⬜ |
 | 67 | [543](https://leetcode.com/problems/diameter-of-binary-tree/) | [Diameter of Binary Tree](./Day-067-Diameter-of-Binary-Tree) | 🟢 Easy |  | ⬜ |
