@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 67 of 140 complete** | **67 / 140 solved**
+**Day 68 of 140 complete** | **68 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 34     | 51      |
-| 🟡 Medium  | 31      | 83      |
+| 🟡 Medium  | 32      | 83      |
 | 🔴 Hard    | 2      | 6       |
-| **All**    | **67**  | **140** |
+| **All**    | **68**  | **140** |
 
 ---
 
@@ -192,7 +192,7 @@ Day-001-Longest-Common-Prefix/
 | 65 | [572](https://leetcode.com/problems/subtree-of-another-tree/) | [Subtree of Another Tree](./Day-065-Subtree-of-Another-Tree) | 🟢 Easy | Tree DFS | ✅ |
 | 66 | [110](https://leetcode.com/problems/balanced-binary-tree/) | [Balanced Binary Tree](./Day-066-Balanced-Binary-Tree) | 🟢 Easy | Tree DFS | ✅ |
 | 67 | [543](https://leetcode.com/problems/diameter-of-binary-tree/) | [Diameter of Binary Tree](./Day-067-Diameter-of-Binary-Tree) | 🟢 Easy | Tree DFS | ✅ |
-| 68 | [235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [Lowest Common Ancestor of a Binary Search Tree](./Day-068-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) | 🟡 Medium |  | ⬜ |
+| 68 | [235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [Lowest Common Ancestor of a Binary Search Tree](./Day-068-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) | 🟡 Medium | BST Navigation | ✅ |
 | 69 | [236](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Lowest Common Ancestor of a Binary Tree](./Day-069-Lowest-Common-Ancestor-of-a-Binary-Tree) | 🟡 Medium |  | ⬜ |
 | 70 | [102](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [Binary Tree Level Order Traversal](./Day-070-Binary-Tree-Level-Order-Traversal) | 🟡 Medium |  | ⬜ |
 | 71 | [199](https://leetcode.com/problems/binary-tree-right-side-view/) | [Binary Tree Right Side View](./Day-071-Binary-Tree-Right-Side-View) | 🟡 Medium |  | ⬜ |
