@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 70 of 140 complete** | **70 / 140 solved**
+**Day 71 of 140 complete** | **71 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 34     | 51      |
-| 🟡 Medium  | 34      | 83      |
+| 🟡 Medium  | 35      | 83      |
 | 🔴 Hard    | 2      | 6       |
-| **All**    | **70**  | **140** |
+| **All**    | **71**  | **140** |
 
 ---
 
@@ -195,7 +195,7 @@ Day-001-Longest-Common-Prefix/
 | 68 | [235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [Lowest Common Ancestor of a Binary Search Tree](./Day-068-Lowest-Common-Ancestor-of-a-Binary-Search-Tree) | 🟡 Medium | BST Navigation | ✅ |
 | 69 | [236](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Lowest Common Ancestor of a Binary Tree](./Day-069-Lowest-Common-Ancestor-of-a-Binary-Tree) | 🟡 Medium | Tree DFS | ✅ |
 | 70 | [102](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [Binary Tree Level Order Traversal](./Day-070-Binary-Tree-Level-Order-Traversal) | 🟡 Medium | Tree BFS | ✅ |
-| 71 | [199](https://leetcode.com/problems/binary-tree-right-side-view/) | [Binary Tree Right Side View](./Day-071-Binary-Tree-Right-Side-View) | 🟡 Medium |  | ⬜ |
+| 71 | [199](https://leetcode.com/problems/binary-tree-right-side-view/) | [Binary Tree Right Side View](./Day-071-Binary-Tree-Right-Side-View) | 🟡 Medium | Tree BFS | ✅ |
 | 72 | [1448](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | [Count Good Nodes in Binary Tree](./Day-072-Count-Good-Nodes-in-Binary-Tree) | 🟡 Medium |  | ⬜ |
 | 73 | [98](https://leetcode.com/problems/validate-binary-search-tree/) | [Validate Binary Search Tree](./Day-073-Validate-Binary-Search-Tree) | 🟡 Medium |  | ⬜ |
 | 74 | [230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Kth Smallest Element in a BST](./Day-074-Kth-Smallest-Element-in-a-BST) | 🟡 Medium |  | ⬜ |
