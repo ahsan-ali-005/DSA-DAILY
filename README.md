@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 73 of 140 complete** | **73 / 140 solved**
+**Day 74 of 140 complete** | **74 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 34     | 51      |
-| 🟡 Medium  | 37      | 83      |
+| 🟡 Medium  | 38      | 83      |
 | 🔴 Hard    | 2      | 6       |
-| **All**    | **73**  | **140** |
+| **All**    | **74**  | **140** |
 
 ---
 
@@ -198,7 +198,7 @@ Day-001-Longest-Common-Prefix/
 | 71 | [199](https://leetcode.com/problems/binary-tree-right-side-view/) | [Binary Tree Right Side View](./Day-071-Binary-Tree-Right-Side-View) | 🟡 Medium | Tree BFS | ✅ |
 | 72 | [1448](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | [Count Good Nodes in Binary Tree](./Day-072-Count-Good-Nodes-in-Binary-Tree) | 🟡 Medium | Tree DFS | ✅ |
 | 73 | [98](https://leetcode.com/problems/validate-binary-search-tree/) | [Validate Binary Search Tree](./Day-073-Validate-Binary-Search-Tree) | 🟡 Medium | Tree DFS | ✅ |
-| 74 | [230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Kth Smallest Element in a BST](./Day-074-Kth-Smallest-Element-in-a-BST) | 🟡 Medium |  | ⬜ |
+| 74 | [230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Kth Smallest Element in a BST](./Day-074-Kth-Smallest-Element-in-a-BST) | 🟡 Medium | Inorder Traversal | ✅ |
 | 75 | [105](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | [Construct Binary Tree from Preorder and Inorder Traversal](./Day-075-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) | 🟡 Medium |  | ⬜ |
 | 76 | [124](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [Binary Tree Maximum Path Sum](./Day-076-Binary-Tree-Maximum-Path-Sum) | 🔴 Hard |  | ⬜ |
 | 77 | [297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Serialize and Deserialize Binary Tree](./Day-077-Serialize-and-Deserialize-Binary-Tree) | 🔴 Hard |  | ⬜ |
