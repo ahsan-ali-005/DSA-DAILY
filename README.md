@@ -200,7 +200,7 @@ Day-001-Longest-Common-Prefix/
 | 73 | [98](https://leetcode.com/problems/validate-binary-search-tree/) | [Validate Binary Search Tree](./Day-073-Validate-Binary-Search-Tree) | 🟡 Medium | Tree DFS | ✅ |
 | 74 | [230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Kth Smallest Element in a BST](./Day-074-Kth-Smallest-Element-in-a-BST) | 🟡 Medium | Inorder Traversal | ✅ |
 | 75 | [105](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | [Construct Binary Tree from Preorder and Inorder Traversal](./Day-075-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) | 🟡 Medium | Tree DFS + Hash Map | ✅ |
-| 76 | [124](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [Binary Tree Maximum Path Sum](./Day-076-Binary-Tree-Maximum-Path-Sum) | 🔴 Hard |  | ⬜ |
+| 76 | [124](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [Binary Tree Maximum Path Sum](./Day-076-Binary-Tree-Maximum-Path-Sum) | 🔴 Hard | Tree DFS | ✅ |
 | 77 | [297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Serialize and Deserialize Binary Tree](./Day-077-Serialize-and-Deserialize-Binary-Tree) | 🔴 Hard |  | ⬜ |
 
 
