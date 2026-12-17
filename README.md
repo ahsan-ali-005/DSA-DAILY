@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 75 of 140 complete** | **75 / 140 solved**
+**Day 76 of 140 complete** | **76 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 34     | 51      |
 | 🟡 Medium  | 39      | 83      |
-| 🔴 Hard    | 2      | 6       |
-| **All**    | **75**  | **140** |
+| 🔴 Hard    | 3      | 6       |
+| **All**    | **76**  | **140** |
 
 ---
 
