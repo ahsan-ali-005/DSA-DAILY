@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 76 of 140 complete** | **76 / 140 solved**
+**Day 77 of 140 complete** | **77 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 34     | 51      |
 | 🟡 Medium  | 39      | 83      |
-| 🔴 Hard    | 3      | 6       |
-| **All**    | **76**  | **140** |
+| 🔴 Hard    | 4      | 6       |
+| **All**    | **77**  | **140** |
 
 ---
 
@@ -201,7 +201,7 @@ Day-001-Longest-Common-Prefix/
 | 74 | [230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Kth Smallest Element in a BST](./Day-074-Kth-Smallest-Element-in-a-BST) | 🟡 Medium | Inorder Traversal | ✅ |
 | 75 | [105](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | [Construct Binary Tree from Preorder and Inorder Traversal](./Day-075-Construct-Binary-Tree-from-Preorder-and-Inorder-Traversal) | 🟡 Medium | Tree DFS + Hash Map | ✅ |
 | 76 | [124](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [Binary Tree Maximum Path Sum](./Day-076-Binary-Tree-Maximum-Path-Sum) | 🔴 Hard | Tree DFS | ✅ |
-| 77 | [297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Serialize and Deserialize Binary Tree](./Day-077-Serialize-and-Deserialize-Binary-Tree) | 🔴 Hard |  | ⬜ |
+| 77 | [297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Serialize and Deserialize Binary Tree](./Day-077-Serialize-and-Deserialize-Binary-Tree) | 🔴 Hard | Tree DFS | ✅ |
 
 
 ### Phase 8 - Tries
