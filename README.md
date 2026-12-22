@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 78 of 140 complete** | **78 / 140 solved**
+**Day 79 of 140 complete** | **79 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 34     | 51      |
-| 🟡 Medium  | 40      | 83      |
+| 🟡 Medium  | 41      | 83      |
 | 🔴 Hard    | 4      | 6       |
-| **All**    | **78**  | **140** |
+| **All**    | **79**  | **140** |
 
 ---
 
@@ -211,7 +211,7 @@ Day-001-Longest-Common-Prefix/
 | Day | # | Problem | Difficulty | Technique | Solved |
 | --- | --- | ------- | ---------- | --------- | ------ |
 | 78 | [208](https://leetcode.com/problems/implement-trie-prefix-tree/) | [Implement Trie (Prefix Tree)](./Day-078-Implement-Trie-Prefix-Tree) | 🟡 Medium | Trie | ✅ |
-| 79 | [211](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | [Design Add and Search Words Data Structure](./Day-079-Design-Add-and-Search-Words-Data-Structure) | 🟡 Medium |  | ⬜ |
+| 79 | [211](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | [Design Add and Search Words Data Structure](./Day-079-Design-Add-and-Search-Words-Data-Structure) | 🟡 Medium | Trie | ✅ |
 | 80 | [212](https://leetcode.com/problems/word-search-ii/) | [Word Search II](./Day-080-Word-Search-II) | 🔴 Hard |  | ⬜ |
 
 
