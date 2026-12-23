@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 81 of 140 complete** | **81 / 140 solved**
+**Day 82 of 140 complete** | **82 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
-| 🟢 Easy    | 35     | 51      |
+| 🟢 Easy    | 36     | 51      |
 | 🟡 Medium  | 41      | 83      |
 | 🔴 Hard    | 5      | 6       |
-| **All**    | **81**  | **140** |
+| **All**    | **82**  | **140** |
 
 ---
 
@@ -222,7 +222,7 @@ Day-001-Longest-Common-Prefix/
 | Day | # | Problem | Difficulty | Technique | Solved |
 | --- | --- | ------- | ---------- | --------- | ------ |
 | 81 | [1046](https://leetcode.com/problems/last-stone-weight/) | [Last Stone Weight](./Day-081-Last-Stone-Weight) | 🟢 Easy | Max Heap | ✅ |
-| 82 | [703](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | [Kth Largest Element in a Stream](./Day-082-Kth-Largest-Element-in-a-Stream) | 🟢 Easy |  | ⬜ |
+| 82 | [703](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | [Kth Largest Element in a Stream](./Day-082-Kth-Largest-Element-in-a-Stream) | 🟢 Easy | Min Heap | ✅ |
 | 83 | [215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Kth Largest Element in an Array](./Day-083-Kth-Largest-Element-in-an-Array) | 🟡 Medium |  | ⬜ |
 | 84 | [973](https://leetcode.com/problems/k-closest-points-to-origin/) | [K Closest Points to Origin](./Day-084-K-Closest-Points-to-Origin) | 🟡 Medium |  | ⬜ |
 | 85 | [295](https://leetcode.com/problems/find-median-from-data-stream/) | [Find Median from Data Stream](./Day-085-Find-Median-from-Data-Stream) | 🔴 Hard |  | ⬜ |
