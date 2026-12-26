@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 84 of 140 complete** | **84 / 140 solved**
+**Day 85 of 140 complete** | **85 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 36     | 51      |
 | 🟡 Medium  | 43      | 83      |
-| 🔴 Hard    | 5      | 6       |
-| **All**    | **84**  | **140** |
+| 🔴 Hard    | 6      | 6       |
+| **All**    | **85**  | **140** |
 
 ---
 
@@ -225,7 +225,7 @@ Day-001-Longest-Common-Prefix/
 | 82 | [703](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | [Kth Largest Element in a Stream](./Day-082-Kth-Largest-Element-in-a-Stream) | 🟢 Easy | Min Heap | ✅ |
 | 83 | [215](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Kth Largest Element in an Array](./Day-083-Kth-Largest-Element-in-an-Array) | 🟡 Medium | Quickselect | ✅ |
 | 84 | [973](https://leetcode.com/problems/k-closest-points-to-origin/) | [K Closest Points to Origin](./Day-084-K-Closest-Points-to-Origin) | 🟡 Medium | Min Heap | ✅ |
-| 85 | [295](https://leetcode.com/problems/find-median-from-data-stream/) | [Find Median from Data Stream](./Day-085-Find-Median-from-Data-Stream) | 🔴 Hard |  | ⬜ |
+| 85 | [295](https://leetcode.com/problems/find-median-from-data-stream/) | [Find Median from Data Stream](./Day-085-Find-Median-from-Data-Stream) | 🔴 Hard | Max + Min Heap | ✅ |
 
 
 ### Phase 10 - Backtracking
