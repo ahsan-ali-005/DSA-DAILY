@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 85 of 140 complete** | **85 / 140 solved**
+**Day 86 of 140 complete** | **86 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 36     | 51      |
-| 🟡 Medium  | 43      | 83      |
+| 🟡 Medium  | 44      | 83      |
 | 🔴 Hard    | 6      | 6       |
-| **All**    | **85**  | **140** |
+| **All**    | **86**  | **140** |
 
 ---
 
@@ -234,7 +234,7 @@ Day-001-Longest-Common-Prefix/
 
 | Day | # | Problem | Difficulty | Technique | Solved |
 | --- | --- | ------- | ---------- | --------- | ------ |
-| 86 | [78](https://leetcode.com/problems/subsets/) | [Subsets](./Day-086-Subsets) | 🟡 Medium |  | ⬜ |
+| 86 | [78](https://leetcode.com/problems/subsets/) | [Subsets](./Day-086-Subsets) | 🟡 Medium | Backtracking | ✅ |
 | 87 | [90](https://leetcode.com/problems/subsets-ii/) | [Subsets II](./Day-087-Subsets-II) | 🟡 Medium |  | ⬜ |
 | 88 | [46](https://leetcode.com/problems/permutations/) | [Permutations](./Day-088-Permutations) | 🟡 Medium |  | ⬜ |
 | 89 | [17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | [Letter Combinations of a Phone Number](./Day-089-Letter-Combinations-of-a-Phone-Number) | 🟡 Medium |  | ⬜ |
