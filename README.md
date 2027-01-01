@@ -24,14 +24,14 @@ The goal isn't to chase a number. The goal is to:
 
 ## 📊 Progress
 
-**Day 89 of 140 complete** | **89 / 140 solved**
+**Day 90 of 140 complete** | **90 / 140 solved**
 
 | Difficulty | Solved | Total   |
 | ---------- | ------ | ------- |
 | 🟢 Easy    | 36     | 51      |
-| 🟡 Medium  | 47      | 83      |
+| 🟡 Medium  | 48      | 83      |
 | 🔴 Hard    | 6      | 6       |
-| **All**    | **89**  | **140** |
+| **All**    | **90**  | **140** |
 
 ---
 
@@ -238,7 +238,7 @@ Day-001-Longest-Common-Prefix/
 | 87 | [90](https://leetcode.com/problems/subsets-ii/) | [Subsets II](./Day-087-Subsets-II) | 🟡 Medium | Backtracking | ✅ |
 | 88 | [46](https://leetcode.com/problems/permutations/) | [Permutations](./Day-088-Permutations) | 🟡 Medium | Recursion | ✅ |
 | 89 | [17](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | [Letter Combinations of a Phone Number](./Day-089-Letter-Combinations-of-a-Phone-Number) | 🟡 Medium | Backtracking | ✅ |
-| 90 | [22](https://leetcode.com/problems/generate-parentheses/) | [Generate Parentheses](./Day-090-Generate-Parentheses) | 🟡 Medium |  | ⬜ |
+| 90 | [22](https://leetcode.com/problems/generate-parentheses/) | [Generate Parentheses](./Day-090-Generate-Parentheses) | 🟡 Medium | Backtracking | ✅ |
 | 91 | [39](https://leetcode.com/problems/combination-sum/) | [Combination Sum](./Day-091-Combination-Sum) | 🟡 Medium |  | ⬜ |
 | 92 | [79](https://leetcode.com/problems/word-search/) | [Word Search](./Day-092-Word-Search) | 🟡 Medium |  | ⬜ |
 
